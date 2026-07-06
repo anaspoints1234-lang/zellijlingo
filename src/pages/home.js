@@ -9,6 +9,8 @@ const LANGUAGES = [
   { code: 'it', name: 'الإيطالية', flag: '🇮🇹' },
   { code: 'ja', name: 'اليابانية', flag: '🇯🇵' },
   { code: 'tr', name: 'التركية', flag: '🇹🇷' },
+  { code: 'pt', name: 'البرتغالية', flag: '🇵🇹' },
+  { code: 'ko', name: 'الكورية', flag: '🇰🇷' },
 ];
 
 export function renderHomePage() {
